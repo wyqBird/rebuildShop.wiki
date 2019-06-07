@@ -1,1 +1,3 @@
-Welcome to the rebuildShop wiki!
+# Welcome to the rebuildShop wiki!
+
+基于SOA架构，SpringBoot2 整合 dubbo，重构淘淘商城，功能逐步完善中...
